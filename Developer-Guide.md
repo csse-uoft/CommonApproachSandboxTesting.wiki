@@ -9,7 +9,7 @@ Explain benefits of this project. What can developers earn out of this project? 
 > JavaScript, React
 
 #### Backend
-> Sparkle, GraphDB, MongoDB
+> SPARQL, GraphDB, MongoDB
 
 # Getting Started
 This page illustrates how to set up both the frontend and the backend. \
