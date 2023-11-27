@@ -1,9 +1,19 @@
 All files related to frontend API are in `frontend/src/api`.
 
 ## advancedSearchAPI
-
+### fetchForAdvancedSearch(genericType, genericItemType)
+ - Fetch the genericItemType in category genericType in JSON format.
+### advancedSearchGeneric(genericType, genericItemType, body)
+ - Update (PUT) the advanced search result specified by genericType and genericItemType with body.
 ## characteristicsAPI
-
+### createCharacteristic(params)
+### updateCharacteristic(uri, params)
+### fetchCharacteristic(id)
+### fetchCharacteristics()
+### deleteCharacteristic(id)
+### fetchCharacteristicFieldTypes()
+### fetchCharacteristicsDataTypes()
+### fetchCharacteristicsOptionsFromClass()
 ## clientAPI
 
 ## codeAPI
