@@ -71,7 +71,7 @@ docker run --name mongo -p 27017:27017 --restart unless-stopped -d mongo:latest
 ```
 
 
-* To start backend,
+* To start backend, first run Docker, and then in the terminal,
 
 ```shell
 yarn start
