@@ -56,11 +56,7 @@ npm install -g yarn
 yarn install
 ```
 
-* Copy `.env` to `./backend/.env`
-
-> `.env` includes credentials for mailing server.
-
-* Also start GraphDB and MongoDB by,
+* Also, start GraphDB and MongoDB by,
 
 ```shell
  docker run -p 7200:7200 -d --name graphdb --restart unless-stopped -t ontotext/graphdb:10.0.2 --GDB_HEAP_SIZE=6G -Dgraphdb.workbench.maxUploadSize=2097152000
